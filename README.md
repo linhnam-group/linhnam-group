@@ -32,6 +32,7 @@
 | [timeszones.space](https://timeszones.space) | Times Zones — coworking và hạ tầng đổi mới sáng tạo tại TP.HCM |
 | [linhnam.store](https://linhnam.store) | Lĩnh Nam Trading — thương mại xuất nhập khẩu, phân phối đa kênh |
 | [linhnamcosmos.capital](https://linhnamcosmos.capital) | Lĩnh Nam Cosmos — kiến tạo và thương mại hoá IP văn hoá Việt Nam |
+| [masterclub.capital](https://masterclub.capital) | The Master Club — câu lạc bộ nhà đầu tư do FUDUBANK vận hành |
 
 Trạng thái hoạt động của các trang trên được đo tự động mỗi 5 phút và công khai tại [linhnam-group.github.io/status](https://linhnam-group.github.io/status/).
 
